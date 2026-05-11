@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Vitjiukua Kaereho 👋
 
-<!--
-**VitjiukuaKaereho/VitjiukuaKaereho** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a 3rd-year(final year) Software Engineering student at the **Namibia University of Science and Technology (NUST)**, passionate about **data science** and using data to solve real-world problems in Namibia and Africa.
 
-Here are some ideas to get you started:
+## 🔭 What I'm working on
+- Building my data science portfolio with projects focused on Namibian and African datasets
+- Learning Python for data analysis (pandas, matplotlib, seaborn)
+- Developing skills in machine learning with scikit-learn
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills & Tools
+`Python` `SQL` `Java` `Kotlin` `JavaScript` `HTML/CSS`  
+`pandas` `matplotlib` `seaborn` `Jupyter Notebook`
+
+## 📜 Certifications
+- Cisco Data Analytics Essentials
+
+## 🎯 Goals
+- Land a data science internship at a leading Namibian company
+- Build projects that tell stories with real African data
+
+## 📫 Contact me
+- Email: vitjiukuakaereho@gmail.com
+  
